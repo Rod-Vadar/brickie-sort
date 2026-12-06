@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="640" viewBox="0 0 1100 640" role="img" aria-labelledby="title desc">
+<title id="title">The Brickie and the Devil</title>
+<desc id="desc">A thoughtful bricklayer in traditional work clothes faces a comical, mischievous Devil across an irregular pile of bricks in a warm, old-fashioned landscape.</desc>
+<defs>
+  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#f3d69e"/><stop offset="1" stop-color="#fff1d5"/></linearGradient>
+  <pattern id="ground" width="36" height="24" patternUnits="userSpaceOnUse"><path d="M3 16q5-6 10 0 M24 8q3-4 6 0" fill="none" stroke="#9a9b6e" stroke-width="1" opacity=".35"/></pattern>
+  <g id="brick"><rect width="63" height="29" rx="3" fill="#b95e44" stroke="#7d4434" stroke-width="2"/><path d="M8 8h14 M39 20h14" fill="none" stroke="#eaa17a" stroke-width="2" opacity=".75"/></g>
+</defs>
+<rect width="1100" height="640" rx="24" fill="url(#sky)"/>
+<circle cx="820" cy="135" r="58" fill="#f6b85c" opacity=".6"/>
+<path d="M0 357 Q180 255 345 361 Q520 275 688 364 Q865 240 1100 349 V640 H0Z" fill="#bac19a"/>
+<path d="M0 415 Q210 365 392 421 T770 408 T1100 400 V640 H0Z" fill="#d6c39a"/>
+<path d="M0 415 Q210 365 392 421 T770 408 T1100 400 V640 H0Z" fill="url(#ground)"/>
+<!-- A distant cottage and old-fashioned landscape -->
+<g stroke="#7c604c" stroke-width="3" stroke-linejoin="round"><path d="M70 350v-91h145v91" fill="#f2e3bf"/><path d="M53 265l88-62 90 62z" fill="#9c5c44"/><path d="M95 258v-52h22v37" fill="#91604c"/><rect x="93" y="279" width="34" height="36" fill="#acc5c1"/><path d="M110 279v36m-17-18h34" fill="none"/><path d="M160 350v-52q17-18 33 0v52" fill="#86634e"/></g>
+<path d="M27 385q85-14 187 0" fill="none" stroke="#87916b" stroke-width="6" stroke-linecap="round"/>
+<!-- Decorative pile: illustrative, not a counted mathematical diagram -->
+<g transform="translate(383 417)">
+  <g transform="rotate(-5 158 60)"><use href="#brick" x="0" y="72"/><use href="#brick" x="65" y="72"/><use href="#brick" x="130" y="72"/><use href="#brick" x="195" y="72"/><use href="#brick" x="260" y="72"/>
+  <use href="#brick" x="25" y="41"/><use href="#brick" x="91" y="41"/><use href="#brick" x="157" y="41"/><use href="#brick" x="223" y="41"/>
+  <use href="#brick" x="61" y="10"/><use href="#brick" x="127" y="10"/><use href="#brick" x="193" y="10"/><use href="#brick" x="103" y="-21"/><use href="#brick" x="171" y="-21"/></g>
+  <use href="#brick" x="308" y="74" transform="rotate(12 339 88)"/>
+</g>
+<!-- Bricklayer: cap, rolled sleeves, apron and boots -->
+<g stroke="#493b31" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M248 470l-15 87-48 8q-13 10 3 13h77l26-91" fill="#5a5147"/>
+  <path d="M289 474l26 77 43 11q12 9-3 14h-67l-43-83" fill="#655a4d"/>
+  <path d="M213 306q24-30 79-21l29 119-29 87-86-8 6-91z" fill="#e8d3ad"/>
+  <path d="M239 306l-10 74-15 103q35 24 87 1l-10-108-14-71" fill="#8e6e51"/>
+  <path d="M238 352q22 10 53 2M240 385h48v39h-48z" fill="none" stroke="#604b3d"/>
+  <path d="M219 322q-24 13-30 56l-11 42q-2 16 13 18 12 1 16-13l20-58" fill="#e8d3ad"/>
+  <path d="M293 315q25 3 36 34l20 27-12 11q-24-12-42-35" fill="#e8d3ad"/>
+  <path d="M337 377q14-16 24-11 8 4 1 12l-11 5q14 0 13 8-3 10-21 6l-7-7" fill="#e8bb8d"/>
+  <path d="M231 241q-1 48 21 56 31 4 40-36l-3-24z" fill="#e8bb8d"/>
+  <path d="M228 245q-8-34 16-43 29-11 47 13l8 18q-40-4-71 12z" fill="#6f6754"/>
+  <path d="M230 243q42-13 76-6-5 10-33 12" fill="#6f6754"/>
+  <path d="M267 258q9-4 14 0 M277 276q-8 6-18 1" fill="none"/>
+  <circle cx="273" cy="263" r="2" fill="#493b31" stroke="none"/>
+  <path d="M205 298q-19-5-26-18 M183 271l-8-11 M199 276l2-14" fill="none" stroke="#a97f58" stroke-width="3"/>
+</g>
+<!-- A friendly, mischievous Devil -->
+<g stroke="#653c38" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M814 427q-31 43-4 69 24 21 51-3" fill="none" stroke="#a84d42" stroke-width="13"/><path d="M857 478l24 9-19 17z" fill="#a84d42"/>
+  <path d="M849 467l-12 77-30 23 51 4 18-79 M902 468l24 77 31 19-48 7-37-80" fill="#8b423b"/>
+  <path d="M823 319q28-28 73-7 24 37 20 111l-12 58q-42 16-85-4l-8-73z" fill="#b65343"/>
+  <path d="M827 335q-31 13-53 53l-22-4q-13-3-15 8-1 11 18 14l31 4q22-10 48-39" fill="#b65343"/>
+  <path d="M897 334q25 23 33 57l27 15q11 9 2 16-9 6-22-1l-37-19-20-40" fill="#b65343"/>
+  <path d="M824 241q-9-28-3-50 9 15 26 21 M884 213q17-6 26-24 7 27-5 46" fill="#ead5ac"/>
+  <path d="M818 246q-2 47 42 56 42-4 49-52-10-35-48-36-35 0-43 32z" fill="#cc765d"/>
+  <path d="M833 244q11-9 23-2 M874 242q12-8 23 0" fill="none"/>
+  <circle cx="848" cy="251" r="3" fill="#493b31" stroke="none"/><circle cx="882" cy="251" r="3" fill="#493b31" stroke="none"/>
+  <path d="M844 270q20 24 43-2-18 10-43 2z" fill="#fff1d5"/>
+  <path d="M860 283l8 14 7-14" fill="#7c443a"/>
+</g>
+<g font-family="Georgia, serif" fill="#493b31" text-anchor="middle"><text x="550" y="74" font-size="36" font-weight="bold">The Brickie and the Devil</text><text x="550" y="110" font-size="19" font-style="italic">A fictional tale of a peculiar pile and a patient bricklayer</text></g>
+</svg>

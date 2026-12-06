@@ -1,0 +1,6 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using this metadata."
+title: "Brickie Sort"
+type: software
+authors:
+  - name: "Rod-Vadar"
