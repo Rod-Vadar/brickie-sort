@@ -8,11 +8,7 @@ An exploration of integer factorisation using consecutive odd numbers and the re
 
 ![An irregular pile becomes a rectangular wall](images/brickie_hero.svg)
 
-> **Suggested GitHub description:** Explore integer factorisation by rearranging consecutive odd stacks of bricks, with a simple Python reference implementation.
-
 ## The Brickie and the Devil
-
-*This is a fictional illustration, not a documented historical event.*
 
 ![A thoughtful bricklayer and a mischievous Devil face a wonky pile of bricks](images/brickie_devil_story.svg)
 
