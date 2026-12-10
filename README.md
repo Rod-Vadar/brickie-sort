@@ -204,6 +204,44 @@ print(result.lower, result.upper, result.iterations)
 
 The reference loop uses two cumulative odd-number sums, counters and comparisons, without multiplication, division, square roots or floating point in the search. Exact multiplication verifies the result afterwards. The first pair found is the closest pair; its factors need not themselves be prime.
 
+## Experimental v3: filtering candidate walls
+
+[`brickiev3.py`](brickiev3.py) is a separate, experimental implementation for Python 3.10 or later. It keeps the connection to the brick-wall picture, but uses square roots, division and modular arithmetic to search much faster for suitable inputs. The original [`brickie_sort.py`](brickie_sort.py) and its physical and mathematical explanation remain the reference demonstration.
+
+For an odd number, v3 searches for **N = b^2 - a^2**. A possible value of *b* can work only if **b^2 - N** is a perfect square. Instead of checking every value individually, v3 first rules out many impossible values:
+
+- **Modular masks:** A remainder is what is left after division. For each chosen modulus, a mask marks which remainders of *b* could make *b^2 - N* a square. Passing a mask is necessary, but does not by itself prove the answer is a square.
+- **Adaptive mask selection:** The program selects rules based on the input and the chunk size, using a heuristic that balances filtering against a budget for stored residues. The choices are not proven optimal. `--fixed` uses predefined rules instead.
+- **Mask compression:** If a rule made for a larger modulus repeats with a shorter period, v3 stores that repeating pattern once. It computes the stronger rule first, so compression does not replace it with a potentially weaker test.
+- **Simultaneous bitwise filtering:** The Chinese Remainder Theorem (CRT) combines coprime rules into two periodic wheels. V3 packs wheel and extra-mask positions into bits, then uses bitwise AND to filter a window of candidates together. Only surviving positions need an exact square-root check. The packed representation uses memory proportional to one wheel period; large wheel periods can consume substantial memory.
+
+The physical rearrangement of consecutive odd stacks is Brickie Sort's presentation of the problem. Fermat's difference-of-squares factorisation, modular sieving and the CRT are established mathematical techniques; v3 applies them rather than claiming to invent them. The v3 search is experimental and is not a claim of superior performance over established factorisation algorithms or a method for breaking RSA.
+
+```console
+python brickiev3.py 87
+python brickiev3.py 10097063 --span 100000 --trial-limit 2
+python brickiev3.py --self-test
+python brickiev3.py --help
+```
+
+By default, v3 searches a bounded range; `--span`, `--offset` and `--chunk` control that search, and `--full` requests the entire remaining range, which can take an extremely long time. Small factors and perfect squares are checked first. A search that finds no pair in its requested range is not a primality proof. The filters yield candidates in wheel order, not necessarily increasing order, so for numbers with multiple factor pairs v3 can return a valid pair other than the closest. Returned factors are not certified prime. `--scalar` selects the scalar filtering engine for comparison.
+
+### Earlier experimental versions
+
+The earlier [masked V1](experimental/brickie_v1_masked.py) and [adaptive V2](experimental/brickiev2.py) are included for comparison. They are separate from the original brick-based reference implementation. To run their existing checks, or compare all three versions on the same bounded range:
+
+```console
+python experimental/brickie_v1_masked.py --self-test
+python experimental/brickiev2.py --self-test
+python experimental/benchmark_versions.py 624812214035857151529039098797 --span 100000000 --chunk 100000000 --repeats 3
+```
+
+The comparison reports individual times, medians, settings and whether a factor was found. It includes setup time; an unfinished bounded search is not a full factorisation. V1 defaults to the 30-digit example when no number is supplied, so specify a small number (for example `87`) for a quick demonstration.
+
+### One laptop benchmark
+
+For the same 30-digit semiprime, **N = 624812214035857151529039098797**, the author reports completed runs of 1394.8242 seconds for V1, 600.2035 seconds for V2, and 162.9586 seconds for V3. V3 was **8.56 times faster than V1 on this particular benchmark**, calculated as 1394.8242 / 162.9586. This single-input comparison does not establish performance against established factorisation algorithms. See [BENCHMARKS.md](BENCHMARKS.md) for details and limitations.
+
 ## Benchmarks and limitations
 
 The search can be extremely slow for large inputs, particularly primes and numbers with widely separated closest factors. Its worst case takes O(N) counter increments for input N, with additional arbitrary-precision arithmetic costs. The physical demonstration also stores and prints stacks. See [BENCHMARKS.md](BENCHMARKS.md) for actual measurements and how to reproduce them.
