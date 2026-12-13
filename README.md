@@ -4,7 +4,7 @@
 
 An exploration of integer factorisation using consecutive odd numbers and the rearrangement of bricks.
 
-For an interactive view of square alignments, see the separate [Film Strip Explorer](research-v4/FILM-STRIP-EXPLORER.md).
+The separate [Film Strip Explorer](research-v4/FILM-STRIP-EXPLORER.md) is an interactive way to visualise factorisation. It displays two strips whose block boundaries mark square numbers. Shift one strip by a number and look for an alignment: the difference and sum of the two square roots give a pair of factors. For example, shifting by 15 produces an alignment at 16: `4² − 1² = (4 − 1)(4 + 1) = 3 × 5`. The explorer is a visual research tool; it does not establish a faster general factorisation method.
 
 **The mathematical problem behind RSA can be demonstrated using a pile of bricks and rules that a bricklayer could have followed centuries before computers existed.**
 
