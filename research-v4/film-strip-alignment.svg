@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 280" role="img" aria-labelledby="title desc">
+  <title id="title">Film Strip Sort: alignment for 87</title>
+  <desc id="desc">Two square-number strips share a horizontal scale. The lower strip is shifted right by 87, aligning its hole at 169 with the upper strip hole at 256.</desc>
+  <rect width="860" height="280" rx="18" fill="#192437"/>
+  <g font-family="system-ui, sans-serif" fill="#f1f5f9">
+    <text x="28" y="35" font-size="20" font-weight="700">Square strip</text>
+    <text x="28" y="125" font-size="20" font-weight="700">Square strip shifted right by 87</text>
+    <text x="28" y="257" font-size="17" fill="#cbd5e1">169 + 87 = 256  ·  16² − 13² = 3 × 29 = 87</text>
+  </g>
+  <g fill="#415167"><rect x="28" y="48" width="800" height="38" rx="7"/><rect x="28" y="138" width="800" height="38" rx="7"/></g>
+  <!-- The common scale is 2.5 pixels per unit, starting at x = 45. -->
+  <g stroke="#ffe5a1" stroke-width="4">
+    <path d="M45 49v36 M47.5 49v36 M55 49v36 M67.5 49v36 M85 49v36 M107.5 49v36 M135 49v36 M167.5 49v36 M205 49v36 M247.5 49v36 M295 49v36 M347.5 49v36 M405 49v36 M467.5 49v36 M535 49v36 M607.5 49v36 M685 49v36 M767.5 49v36"/>
+    <path d="M262.5 139v36 M265 139v36 M272.5 139v36 M285 139v36 M302.5 139v36 M325 139v36 M352.5 139v36 M385 139v36 M422.5 139v36 M465 139v36 M512.5 139v36 M565 139v36 M622.5 139v36 M685 139v36 M752.5 139v36 M825 139v36"/>
+  </g>
+  <path d="M685 40v154" stroke="#fbbf24" stroke-width="3" stroke-dasharray="6 5"/>
+  <circle cx="685" cy="198" r="6" fill="#fbbf24"/>
+  <g font-family="system-ui, sans-serif" font-size="15" fill="#f8fafc">
+    <text x="45" y="105" text-anchor="middle">0</text><text x="685" y="105" text-anchor="middle">256</text>
+    <text x="262.5" y="195" text-anchor="middle">0 shifted</text><text x="685" y="221" text-anchor="middle">169 shifted: alignment</text>
+  </g>
+</svg>

@@ -4,6 +4,8 @@
 
 An exploration of integer factorisation using consecutive odd numbers and the rearrangement of bricks.
 
+For an interactive view of square alignments, see the separate [Film Strip Explorer](research-v4/FILM-STRIP-EXPLORER.md).
+
 **The mathematical problem behind RSA can be demonstrated using a pile of bricks and rules that a bricklayer could have followed centuries before computers existed.**
 
 ![An irregular pile becomes a rectangular wall](images/brickie_hero.svg)
