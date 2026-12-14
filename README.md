@@ -10,6 +10,19 @@ The separate [Film Strip Explorer](research-v4/FILM-STRIP-EXPLORER.md) is an int
 
 ![An irregular pile becomes a rectangular wall](images/brickie_hero.svg)
 
+## Engineering overview
+
+This repository combines a mathematical visualisation with an experimental Python factorisation implementation. It includes a command-line interface, mathematical derivations, automated tests, research variants and performance experiments.
+
+**Quick start** (Python 3.7 or later; core implementation has no external dependencies):
+
+```console
+python brickie_sort.py --demo
+python -m unittest -v
+```
+
+Explore the [mathematical proof](MATHEMATICS.md) or the related [Film Strip Explorer desktop application](https://github.com/Rod-Vadar/film-strip-explorer). This is exploratory research, not a claim of a faster general factorisation algorithm.
+
 ## The Brickie and the Devil
 
 ![A thoughtful bricklayer and a mischievous Devil face a wonky pile of bricks](images/brickie_devil_story.svg)
